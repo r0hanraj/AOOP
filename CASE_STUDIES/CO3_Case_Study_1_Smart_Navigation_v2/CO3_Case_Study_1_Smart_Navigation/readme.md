@@ -1,4 +1,4 @@
-# Case Study 1 (CO-3 / M4): Smart Navigation System
+# Case Study 1 CO-3: Smart Navigation System
 **Course:** Advanced Object-Oriented Programming with Java | **A.Y.:** 2026–27  
 **Student:** B. Rohan (2520030319)  
 **Module Focus:** Change Blast Radius, Coupling & Cohesion, Dependency Inversion (Ports & Adapters), Composition Root & Law of Demeter
